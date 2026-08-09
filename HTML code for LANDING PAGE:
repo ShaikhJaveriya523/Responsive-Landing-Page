@@ -32,15 +32,15 @@ Q: HTML code for LANDING PAGE:
 <!--  Features Section -->
 <section class="features">
     <div class="feature-box">
-        <h3> Fast</h3>
+        <h3>⚡ Fast</h3>
         <p>Quick and efficient learning experience.</p>
     </div>
     <div class="feature-box">
-        <h3> Secure</h3>
+        <h3>🔒 Secure</h3>
         <p>Your data is safe with us.</p>
     </div>
     <div class="feature-box">
-        <h3> Easy</h3>
+        <h3>👍 Easy</h3>
         <p>Simple and beginner-friendly design.</p>
     </div>
 </section>
