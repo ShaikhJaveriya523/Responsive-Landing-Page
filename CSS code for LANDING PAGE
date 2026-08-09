@@ -1,0 +1,155 @@
+Q: CSS code for LANDING PAGE:
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: #333;
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hero button:hover {
+    background: #ddd;
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    background: #f4f4f4;
+}
+
+.feature-box {
+    text-align: center;
+    width: 30%;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.card {
+    width: 30%;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px gray;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .features, .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-box, .card {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #000;
+    color: #fff;
+}
+.features {
+    margin-top: 20px;
+}
+
+.cards {
+    margin-top: 20px;
+}
+
+.card {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border-radius: 10px;
+}
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+.hero {
+    margin-top: 70px;
+}
